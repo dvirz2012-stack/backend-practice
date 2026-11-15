@@ -85,3 +85,11 @@ let's take a look at the function loadScript(src), that loads a script with the 
 
 we created a <script> tag and append it to the page, this causes the script
 with the given src to start loading and run when complete.
+
+## How does the browser run the scripts?
+
+The browser and the web server talk using the HTTP protocol: the browser sends a request, and the server sends back a response. Every request has a method that tells the server what the browser wants to do, such as GET (retrieve something), POST (send something new), PUT (update something) and DELETE (remove something).
+
+When we open a website, the browser sends a GET request to the server, and the server responds with the page’s HTML code. The HTML contains tags that point to other files, like <script> for JavaScript and <link> for CSS stylesheets. When the browser notices them, it sends another GET request for each one of these files. Once the files arrive, the browser applies the CSS to the page and executes the JavaScript code.
+
+The important part: the server only sends the files. The browser is the one that runs the JavaScript. This is the difference between frontend code (runs in the browser) and backend code (runs on the server).
