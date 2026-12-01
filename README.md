@@ -1,5 +1,5 @@
 # backend-practice
-
+ 
 JSON:
 JSON is a text format: it is a lightweight data interchange format that is easy for humans to read and write
 and easy for machines to parse and generate, it is often used for transmitting data in web applications between a server and a
